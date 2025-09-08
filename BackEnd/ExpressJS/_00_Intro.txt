@@ -5,3 +5,26 @@ Express enable us to use node and JS with very ease for making websites.
 --> Readability
 --> Less code
 --> can add middleware features
+
+steps to create express server:
+    1. create directory (mkdir)
+    2. create index.js file or javascript file (touch)
+    3. initialise NPM (npm init -y) --> ("type":"module" --> for using import method)
+    4. install the express package (npm i express)
+    5. write server application in index.js
+    6. start server (node index.js)
+
+HTTP(Hyper Text Transfer Protocol) request:
+    GET     : Request a resource from server
+    POST    : Sending a resource to the server
+    PUT     : Replace a resource (kind of update method)
+    PATCH   : also a update method but it patch up the resource
+    DELETE  : Delete the resource either from server or data base
+
+https://developer.mozilla.org/docs/web/http/status
+    HTTP request has been successfully completed. Responses are grouped in five classes:
+        Informational responses (100 – 199)
+        Successful responses (200 – 299)
+        Redirection messages (300 – 399)
+        Client error responses (400 – 499)
+        Server error responses (500 – 599)
