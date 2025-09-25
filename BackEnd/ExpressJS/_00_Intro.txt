@@ -28,3 +28,22 @@ https://developer.mozilla.org/docs/web/http/status
         Redirection messages (300 – 399)
         Client error responses (400 – 499)
         Server error responses (500 – 599)
+
+Server -> Middleware -> Routes(GET, POST, PUT, PATCH, DELETE)
+
+Middleware: 
+    Logging
+    Authentication
+    pre-processing request data (ex body-parser)
+    error handling
+
+Middleware -> function that has access to the request object(req), response object(res) and the next middleware function in the application’s request-response cycle.
+    it can execute any code
+    it can make changes to the request and the response objects
+    it can end the request-response cycle
+    it can call the next middleware in the stack
+
+body-parser -> req.body 
+    it means to parse the body of the request
+    it is used to parse the incoming request bodies in a middleware before your handlers, available under the req.body property.
+    it is a piece of express middleware that reads a form's input and stores it as a javascript object accessible through req.body 
