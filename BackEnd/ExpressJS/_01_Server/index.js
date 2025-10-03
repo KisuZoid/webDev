@@ -12,4 +12,6 @@ for start server, command: node index.js
 
 hosting the server locally --> local host
 
+Let, Const, Var : 3 ways to declare variables in JavaScript. Let is used to declare variables that can be reassigned later. Const is used to declare variables that cannot be reassigned after their initial assignment. Var is the old way of declaring variables in JavaScript and has function scope, while Let and Const have block scope.
+
 */

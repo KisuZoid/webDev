@@ -17,3 +17,22 @@
     </form>
 </body>
 </html>
+
+<!--
+Property:
+    <form> tag is used to create an HTML form for user input.
+        action attribute specifies where to send the form data when submitted.
+        method attribute specifies the HTTP method to use when sending form data (GET or POST).
+    <input> tag is used to create interactive controls in a web form that users can use to enter data.
+        type attribute specifies the type of input control to display (e.g., text, password, submit).
+        name attribute is used to reference the form data after it is submitted.
+        placeholder attribute provides a hint to the user of what can be entered in the input field.
+        required attribute indicates that the input field must be filled out before submitting the form.
+    <label> tag is used to define a label for an <input> element, improving accessibility and usability.
+        for attribute links the label to the corresponding input field.
+    <meta> tag provides metadata about the HTML document, such as character set and viewport settings.
+
+    action="/login" means the form data will be sent to the /login route on the server when the form is submitted.
+    method="POST" means the form data will be sent using the POST HTTP method, which is typically used for sending data that will change the server state (like logging in).
+    method="GET" would send the form data as URL parameters, which is less secure for sensitive information like passwords.
+-->
